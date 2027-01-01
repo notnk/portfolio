@@ -2,50 +2,50 @@
 
 **Java backend engineer · Applied AI · Kochi, India**
 
-I build Java and Python services, automate support workflows and use retrieval to help people find answers in their own data.
+I build Java services with Spring Boot and PostgreSQL. In Python, I work on document search, ticket routing and machine learning.
 
-[LinkedIn](https://www.linkedin.com/in/navneethpai/) · [GitHub](https://github.com/notnk) · [OpenBLR live demo](https://openblr-careers.vercel.app)
+[Portfolio](https://notnk.github.io/portfolio/) · [LinkedIn](https://www.linkedin.com/in/navneethpai/) · [GitHub](https://github.com/notnk)
 
 ## Selected projects
 
-### [KINU](https://github.com/notnk/kinu) — A wardrobe that stays on your computer
+### KINU wardrobe API — Java backend
 
-I built a wardrobe catalogue that accepts photos from an iPhone. A local colour mask cleans up the background, and a side-by-side view lets you check the result against the original.
+I built a Spring Boot API for a wardrobe app that accepts photos from a phone. People can browse cleaned previews, download originals and edit garment details without uploading the photos again.
 
-*Spring Boot · PostgreSQL · React*
+The catalogue endpoint returns only metadata. A separate endpoint serves the requested image. I used JDBC to store both versions in PostgreSQL and Flyway to version the schema.
 
-### [OpenBLR](https://github.com/notnk/openblr-careers) — A shorter list of engineering jobs
+*Java 21 · Spring Boot · JDBC · PostgreSQL · Flyway*
 
-I built a dashboard for Java and applied AI roles in Bengaluru and Kochi. It ranks openings from the last 72 hours and keeps a queue of roles worth following up on.
+[Java API](https://github.com/notnk/kinu/blob/main/src/main/java/local/Kinu.java) · [Database schema](https://github.com/notnk/kinu/blob/main/src/main/resources/db/migration/V1__closet.sql)
 
-*JavaScript · Job ranking*
+### ServiceNow ticket triage — Hackathon · First place
 
-### Ticket triage — Routing requests to the right team
+A ticket sent to the wrong team has to be reassigned before anyone can resolve it. I designed a routing assistant that recommends a category and priority for each new request.
 
-A misclassified ticket can spend hours in the wrong queue. My hackathon entry retrieves similar past tickets to recommend a category and priority. It won first place.
+I used Azure embeddings to represent ticket descriptions and FAISS to retrieve similar past cases. Those examples give the assistant context for its recommendation.
 
 *FAISS · Azure embeddings · ServiceNow*
 
-### [Financial Sentiment Analyzer](https://github.com/notnk/Financial-Sentiment-Analyzer) — Reading the mood of market headlines
+### Document Q&A for banking — Applied AI · Prototype
 
-I used sample headlines to explore how sentiment changes over time. Choose a ticker to compare positive, neutral and negative language in an interactive chart.
+I built a compliance assistant that answers questions about banking documents and cites the source passages. It also reads scanned pages so users can search documents that lack selectable text.
 
-*Python · TextBlob · Plotly*
+For retrieval-augmented generation (RAG), I used FastAPI to route questions by complexity and ChromaDB to retrieve relevant passages. The React interface lets users check citations and give feedback on each answer.
 
-### [Chai](https://github.com/notnk/chaiv3) — A points system for everyday rewards
+*Python · FastAPI · ChromaDB · React*
 
-I built a mobile rewards app with Google sign-in, cloud storage for points and secure local storage for sessions.
+### Market headlines and price models — Machine learning · Capstone
 
-*Flutter · Firebase · Cloud Firestore*
+My final-year project explored two questions. Can news headlines help classify market direction? How closely can a model estimate closing prices from historical market data?
 
-### Compliance assistant — Answers you can trace to a document
+A random forest classifier learns from word counts in earlier headlines and predicts market direction for later dates. A separate random forest regressor estimates closing prices. Its random train-test split measures estimation error but leaves forecasting performance untested.
 
-I built a banking Q&A prototype that reads scanned pages and cites the documents behind each answer. It routes questions by complexity and records feedback for review.
+*Python · pandas · scikit-learn · Tkinter*
 
-*FastAPI · ChromaDB · React*
+[Headline classifier](https://github.com/notnk/Stock-market-predication-using-ML/blob/master/rf.py) · [Price regression](https://github.com/notnk/Stock-market-predication-using-ML/blob/master/train.py)
 
 ## Experience and education
 
-Since September 2022, I’ve worked at Tata Consultancy Services on Java services, reporting systems on Google Cloud and support automation. My work with QA and DevOps teams focuses on making releases more reliable.
+Since September 2022, I’ve worked at Tata Consultancy Services on Java services, reporting systems on Google Cloud and support automation. I work with QA and DevOps teams to make releases more reliable.
 
-I studied Information Technology at Rajagiri School of Engineering and Technology (B.Tech., 2018–2022). My final-year project explored stock price prediction with machine learning. [View the project](https://github.com/notnk/Stock-market-predication-using-ML).
+B.Tech. in Information Technology, Rajagiri School of Engineering and Technology, 2018–2022.
